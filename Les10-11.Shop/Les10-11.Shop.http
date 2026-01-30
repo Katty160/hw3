@@ -1,0 +1,6 @@
+@Les10_11.Shop_HostAddress = http://localhost:5020
+
+GET {{Les10_11.Shop_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
